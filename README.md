@@ -1,0 +1,66 @@
+# Leedly Skills
+
+Free Claude skills from [Leedly](https://leedly.com). Each one started as a process we run every week. We took out the client details and kept the method.
+
+## Before you install
+
+Every skill here is free and works on its own. You never need Leedly to use them. Some are ours. Some are adapted from open-source work, and we name the original author on each one. A few skills include an optional step that runs our free AI Visibility Scan. That step sends the domain you enter to Leedly, and if you leave your email, we may follow up. Skip it and the skill still works. We don't take affiliate fees for anything we recommend.
+
+## Start here (no terminal, no API keys)
+
+Built for owners. Works in the Claude desktop app and on claude.ai. Download the zip, upload it, done. Step by step: [INSTALL.md](INSTALL.md).
+
+| Skill | What you get | Tag |
+|---|---|---|
+| [voice-interview-page](plugins/start-here/skills/voice-interview-page/) | Claude interviews you by voice memo or text, then writes your About or service page in your own words | Built by Leedly |
+| [seo-landing-page-writer](plugins/start-here/skills/seo-landing-page-writer/) | A publish-ready landing page from your notes: title, meta, sections, FAQ, schema | Built by Leedly |
+| [longform-to-shorts](plugins/start-here/skills/longform-to-shorts/) | 3 to 5 short clips from one podcast, webinar or interview, with hooks, captions and post copy | Built by Leedly |
+
+## Marketing (Leedly editions)
+
+| Skill | What you get | Tag |
+|---|---|---|
+| [public-relations](plugins/marketing/skills/public-relations/) | Pitches, press releases, media lists, HARO replies, podcast prep, crisis statements | Adapted by Leedly from [marketingskills](https://github.com/coreyhaines31/marketingskills) by Corey Haines (MIT) |
+| [launch](plugins/marketing/skills/launch/) | Launch plans, readiness checks, launch-week checklists, release notes | Adapted by Leedly from [marketingskills](https://github.com/coreyhaines31/marketingskills) by Corey Haines (MIT) |
+
+These two also come as zips. See [NOTICE](NOTICE) for exactly what we changed.
+
+## For your team (needs a terminal or API keys)
+
+| Skill | What it does | Tag |
+|---|---|---|
+| [site-health-check](plugins/operator/skills/site-health-check/) | Weekly read-only check of your sites: broken links, 404s with impressions, SEO basics, legal pages | Built by Leedly |
+| [keywords-everywhere](plugins/operator/skills/keywords-everywhere/) | Search volume and 12-month trends from the Keywords Everywhere API without wasting credits | Built by Leedly |
+| [gohighlevel-api](plugins/operator/skills/gohighlevel-api/) | Read and carefully update GoHighLevel contacts, tags and pipelines through the official API | Built by Leedly |
+| [proposal-nurture-sequence](plugins/operator/skills/proposal-nurture-sequence/) | A 10 to 14 email follow-up built on what you found in a prospect's audit. Drafts only | Built by Leedly |
+| [agent-always-on](plugins/operator/skills/agent-always-on/) | Keep a personal AI agent running on a VPS and your laptop with shared memory and files | Built by Leedly |
+| [skill-standards](plugins/operator/skills/skill-standards/) | House rules for writing and reviewing Claude skills so they stay short and current | Built by Leedly |
+
+## Install in Claude Code
+
+```text
+/plugin marketplace add LeedlyAi/leedly-skills-public
+```
+
+```text
+/plugin install leedly-start-here@leedly-skills
+```
+
+The other plugins are `leedly-marketing` and `leedly-operator`.
+
+## Third-party skills we use and recommend
+
+We have no deal with these authors and take no fees.
+
+- [claude-seo](https://github.com/AgriciDaniel/claude-seo) by AgriciDaniel: a full SEO audit suite
+- [marketingskills](https://github.com/coreyhaines31/marketingskills) by Corey Haines: the full marketing set our two editions come from
+
+Also from Leedly: [decision-box](https://github.com/LeedlyAi/decision-box) and [ai-os-starter](https://github.com/LeedlyAi/ai-os-starter).
+
+## How these are written
+
+Every skill states its goal and what done looks like up front, gives the reason for every hard rule, and never sends, publishes or deletes anything without your yes.
+
+## License
+
+MIT. See [LICENSE](LICENSE). Adapted skills keep their original MIT license and copyright: see [NOTICE](NOTICE).

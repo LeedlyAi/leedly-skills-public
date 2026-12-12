@@ -1,0 +1,14 @@
+Leedly Skills
+Copyright (c) 2026 Leedly. MIT License (see LICENSE).
+
+This repository includes adapted work:
+
+plugins/marketing/skills/public-relations
+plugins/marketing/skills/launch
+  Adapted from marketingskills by Corey Haines
+  https://github.com/coreyhaines31/marketingskills
+  Upstream commit: 64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1 (public-relations 1.3.2, launch 2.3.0)
+  Copyright (c) 2025 Corey Haines. MIT License (see plugins/marketing/LICENSE-marketingskills).
+  Leedly changes: em-dashes replaced with commas or colons, a "Leedly edition"
+  note at the top, and one optional final step that points to Leedly's free
+  AI Visibility Scan. Everything else is the upstream text.

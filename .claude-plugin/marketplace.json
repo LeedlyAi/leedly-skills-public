@@ -1,0 +1,27 @@
+{
+  "name": "leedly-skills",
+  "owner": {
+    "name": "Leedly",
+    "url": "https://leedly.com"
+  },
+  "metadata": {
+    "description": "Free Claude skills from Leedly. Every skill works on its own."
+  },
+  "plugins": [
+    {
+      "name": "leedly-start-here",
+      "source": "./plugins/start-here",
+      "description": "Three skills for business owners: an About or service page in your own words, a landing page that ranks and gets quoted by AI answers, and short clips from one long recording. No setup, no API keys."
+    },
+    {
+      "name": "leedly-operator",
+      "source": "./plugins/operator",
+      "description": "Skills for the person who runs your systems: weekly site health check, keyword volume, GoHighLevel API, proposal follow-up drafts, an always-on agent setup, and house rules for writing skills. Some need a terminal or API keys."
+    },
+    {
+      "name": "leedly-marketing",
+      "source": "./plugins/marketing",
+      "description": "Leedly editions of public-relations and launch, adapted from Corey Haines's marketingskills (MIT). Each adds one optional step to check AI visibility afterward."
+    }
+  ]
+}

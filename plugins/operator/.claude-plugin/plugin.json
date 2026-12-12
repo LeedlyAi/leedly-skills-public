@@ -1,0 +1,18 @@
+{
+  "name": "leedly-operator",
+  "version": "1.0.0",
+  "description": "Skills for the person who runs your systems: weekly site health check, keyword volume, GoHighLevel API, proposal follow-up drafts, an always-on agent setup, and house rules for writing skills. Some need a terminal or API keys.",
+  "author": {
+    "name": "Leedly",
+    "url": "https://leedly.com"
+  },
+  "homepage": "https://leedly.com/skills/",
+  "repository": "https://github.com/LeedlyAi/leedly-skills-public",
+  "license": "MIT",
+  "keywords": [
+    "operations",
+    "seo",
+    "crm",
+    "agents"
+  ]
+}
