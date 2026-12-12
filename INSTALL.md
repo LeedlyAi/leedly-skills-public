@@ -1,6 +1,6 @@
 # Install a Leedly skill without a terminal
 
-Takes about two minutes. Works in the Claude desktop app and on claude.ai, on a paid Claude plan.
+Takes about two minutes. Works in the Claude desktop app and on claude.ai. Tested on claude.ai on 2026-12-12.
 
 ## 1. Download the zip
 
@@ -12,17 +12,16 @@ Get it from [leedly.com/skills](https://leedly.com/skills/). Don't unzip it.
 - public-relations.zip
 - launch.zip
 
-## 2. Turn on skills
+## 2. Upload it
 
-In Claude, open **Settings**, then **Capabilities**. Make sure **Code execution and file creation** is on. Skills need it.
+1. In Claude, click **Plugins** in the left sidebar.
+2. Click **Add**, then **Upload plugin**.
+3. Drag the zip onto the box, or click to browse for it.
+4. Check the preview shows the skill's name and description, then click **Upload**.
 
-On a Team or Enterprise plan, an admin may need to allow skills for the organization first.
+You'll see "added and ready to use". On a Team or Enterprise plan, an admin may need to allow uploads for the organization first.
 
-## 3. Upload
-
-Still in **Settings**, find **Skills** and click **Upload skill**. Pick the zip. It shows up in your list, switched on.
-
-## 4. Use it
+## 3. Use it
 
 Start a new chat and ask for the job in plain words. Claude loads the skill when your request matches it. Try:
 
@@ -36,7 +35,7 @@ Not sure it loaded? Ask "Use the voice-interview-page skill" by name.
 
 ## Remove it
 
-**Settings**, **Skills**, then delete or switch it off. Nothing else changes.
+Open **Plugins**, click the skill, and remove it from the menu. Nothing else changes.
 
 ## What these skills never do
 
