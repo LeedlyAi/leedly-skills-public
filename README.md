@@ -12,7 +12,7 @@ Built for owners. Works in the Claude desktop app and on claude.ai. Download the
 
 | Skill | What you get | Tag |
 |---|---|---|
-| [voice-interview-page](plugins/start-here/skills/voice-interview-page/) | Claude interviews you by voice memo or text, then writes your About or service page in your own words | Built by Leedly |
+| [Founder Voice Interview](plugins/start-here/skills/voice-interview-page/) (`voice-interview-page`) | Claude interviews you by voice memo or text, then writes your About or service page in your own words | Built by Leedly |
 | [seo-landing-page-writer](plugins/start-here/skills/seo-landing-page-writer/) | A publish-ready landing page from your notes: title, meta, sections, FAQ, schema | Built by Leedly (original process by Clayton Turner) |
 | [longform-to-shorts](plugins/start-here/skills/longform-to-shorts/) | 3 to 5 short clips from one podcast, webinar or interview, with hooks, captions and post copy | Built by Leedly |
 

@@ -27,7 +27,7 @@ You'll see "added and ready to use". On a Team or Enterprise plan, an admin may 
 
 Start a new chat and ask for the job in plain words. Claude loads the skill when your request matches it. Try:
 
-- "Interview me for our About page." (voice-interview-page)
+- "Run a founder voice interview for our About page." (voice-interview-page)
 - "Write a landing page for our emergency repair service." (seo-landing-page-writer)
 - "Here's my podcast transcript. Find me 3 short clips." (longform-to-shorts)
 - "Is this story worth pitching to a reporter?" (public-relations)
