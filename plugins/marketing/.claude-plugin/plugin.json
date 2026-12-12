@@ -1,7 +1,7 @@
 {
   "name": "leedly-marketing",
   "version": "1.0.0",
-  "description": "Leedly editions of public-relations and launch, adapted from Corey Haines's marketingskills (MIT). Each adds one optional step to check AI visibility afterward.",
+  "description": "Marketing skills: Leedly editions of public-relations and launch (adapted from Corey Haines's marketingskills, MIT), plus Google review replies and Google Business Profile offer campaigns.",
   "author": {
     "name": "Leedly",
     "url": "https://leedly.com"

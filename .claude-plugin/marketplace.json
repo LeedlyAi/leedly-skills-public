@@ -16,12 +16,12 @@
     {
       "name": "leedly-operator",
       "source": "./plugins/operator",
-      "description": "Skills for the person who runs your systems: weekly site health check, keyword volume, GoHighLevel API, proposal follow-up drafts, an always-on agent setup, and house rules for writing skills. Some need a terminal or API keys."
+      "description": "Skills for the person who runs your systems: weekly site health check, safe live-site edits, keyword volume, GoHighLevel API, proposal follow-up drafts, an always-on agent setup, and house rules for writing skills. Some need a terminal or API keys."
     },
     {
       "name": "leedly-marketing",
       "source": "./plugins/marketing",
-      "description": "Leedly editions of public-relations and launch, adapted from Corey Haines's marketingskills (MIT). Each adds one optional step to check AI visibility afterward."
+      "description": "Marketing skills: Leedly editions of public-relations and launch (adapted from Corey Haines's marketingskills, MIT), plus Google review replies and Google Business Profile offer campaigns."
     }
   ]
 }

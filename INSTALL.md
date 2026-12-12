@@ -11,6 +11,8 @@ Get it from [leedly.com/skills](https://leedly.com/skills/). Don't unzip it.
 - longform-to-shorts.zip
 - public-relations.zip
 - launch.zip
+- review-reply-drafter.zip
+- gbp-offer-campaign.zip
 
 ## 2. Upload it
 
@@ -30,6 +32,8 @@ Start a new chat and ask for the job in plain words. Claude loads the skill when
 - "Here's my podcast transcript. Find me 3 short clips." (longform-to-shorts)
 - "Is this story worth pitching to a reporter?" (public-relations)
 - "Are we ready to launch next month?" (launch)
+- "Draft replies to our last five Google reviews." (review-reply-drafter)
+- "Set up a holiday offer on our Google Business Profile." (gbp-offer-campaign)
 
 Not sure it loaded? Ask "Use the voice-interview-page skill" by name.
 

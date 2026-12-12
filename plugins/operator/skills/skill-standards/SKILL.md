@@ -4,7 +4,8 @@ description: House standards for writing, updating, reviewing, or auditing any C
 metadata:
   version: 1.0.0
   updated: 2026-10-16
-  author: "Leedly. Draws on Anthropic's skill authoring guide and TJ Robertson's skills video."
+  author: Leedly
+  credit: "Draws on Anthropic's skill authoring guide and TJ Robertson's skills video"
   license: MIT
 ---
 

@@ -13,17 +13,20 @@ Built for owners. Works in the Claude desktop app and on claude.ai. Download the
 | Skill | What you get | Tag |
 |---|---|---|
 | [voice-interview-page](plugins/start-here/skills/voice-interview-page/) | Claude interviews you by voice memo or text, then writes your About or service page in your own words | Built by Leedly |
-| [seo-landing-page-writer](plugins/start-here/skills/seo-landing-page-writer/) | A publish-ready landing page from your notes: title, meta, sections, FAQ, schema | Built by Leedly |
+| [seo-landing-page-writer](plugins/start-here/skills/seo-landing-page-writer/) | A publish-ready landing page from your notes: title, meta, sections, FAQ, schema | Built by Leedly (original process by Clayton Turner) |
 | [longform-to-shorts](plugins/start-here/skills/longform-to-shorts/) | 3 to 5 short clips from one podcast, webinar or interview, with hooks, captions and post copy | Built by Leedly |
 
-## Marketing (Leedly editions)
+## Marketing
 
 | Skill | What you get | Tag |
 |---|---|---|
 | [public-relations](plugins/marketing/skills/public-relations/) | Pitches, press releases, media lists, HARO replies, podcast prep, crisis statements | Adapted by Leedly from [marketingskills](https://github.com/coreyhaines31/marketingskills) by Corey Haines (MIT) |
 | [launch](plugins/marketing/skills/launch/) | Launch plans, readiness checks, launch-week checklists, release notes | Adapted by Leedly from [marketingskills](https://github.com/coreyhaines31/marketingskills) by Corey Haines (MIT) |
 
-These two also come as zips. See [NOTICE](NOTICE) for exactly what we changed.
+| [review-reply-drafter](plugins/marketing/skills/review-reply-drafter/) | Owner-voiced replies to Google reviews inside 48 hours, for you to post | Built by Leedly (original SOP by Ari Villa) |
+| [gbp-offer-campaign](plugins/marketing/skills/gbp-offer-campaign/) | A native Google Business Profile Offer post with terms, dates, fine print and a landing page | Built by Leedly (original SOP by Ari Villa) |
+
+All four come as zips. For the two adapted skills, [NOTICE](NOTICE) lists exactly what we changed.
 
 ## For your team (needs a terminal or API keys)
 
@@ -34,6 +37,7 @@ These two also come as zips. See [NOTICE](NOTICE) for exactly what we changed.
 | [gohighlevel-api](plugins/operator/skills/gohighlevel-api/) | Read and carefully update GoHighLevel contacts, tags and pipelines through the official API | Built by Leedly |
 | [proposal-nurture-sequence](plugins/operator/skills/proposal-nurture-sequence/) | A 10 to 14 email follow-up built on what you found in a prospect's audit. Drafts only | Built by Leedly |
 | [agent-always-on](plugins/operator/skills/agent-always-on/) | Keep a personal AI agent running on a VPS and your laptop with shared memory and files | Built by Leedly |
+| [safe-live-site-edits](plugins/operator/skills/safe-live-site-edits/) | Back up, log and verify before AI touches a live website, plus a gate before calling the work done | Built by Leedly (original SOPs by Ari Villa) |
 | [skill-standards](plugins/operator/skills/skill-standards/) | House rules for writing and reviewing Claude skills so they stay short and current | Built by Leedly |
 
 ## Install in Claude Code
@@ -56,6 +60,10 @@ We have no deal with these authors and take no fees.
 - [marketingskills](https://github.com/coreyhaines31/marketingskills) by Corey Haines: the full marketing set our two editions come from
 
 Also from Leedly: [decision-box](https://github.com/LeedlyAi/decision-box) and [ai-os-starter](https://github.com/LeedlyAi/ai-os-starter).
+
+## Credits
+
+Every Leedly skill is published by Leedly. Where one person built the original process, the skill names them in its `credit` field.
 
 ## How these are written
 

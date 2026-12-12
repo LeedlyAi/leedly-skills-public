@@ -4,7 +4,8 @@ description: Write a complete, publish-ready SEO and AI-visibility landing page 
 metadata:
   version: 1.0.0
   updated: 2026-10-16
-  author: Clayton Turner (Leedly / Build & Scale)
+  author: Leedly
+  credit: "Original process by Clayton Turner"
   license: MIT
 ---
 
