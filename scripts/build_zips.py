@@ -18,6 +18,10 @@ ZIP_SKILLS = [
     "plugins/marketing/skills/launch",
     "plugins/marketing/skills/review-reply-drafter",
     "plugins/marketing/skills/gbp-offer-campaign",
+    "plugins/decisions/skills/first-principles",
+    "plugins/decisions/skills/red-team",
+    "plugins/decisions/skills/number-trace",
+    "plugins/decisions/skills/acquisition-due-diligence",
 ]
 EXTRA = {  # license files carried into adapted skills' zips
     "plugins/marketing/skills/public-relations": ["NOTICE", "plugins/marketing/LICENSE-marketingskills"],

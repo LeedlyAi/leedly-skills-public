@@ -1,8 +1,39 @@
 # Install a Leedly skill without a terminal
 
-Takes about two minutes. Works in the Claude desktop app and on claude.ai. Tested on claude.ai on 2026-12-12.
+Two ways in. Pick one.
 
-## 1. Download the zip
+- **No zip, any AI.** Paste one prompt into Claude, ChatGPT, Grok or Cursor. Works anywhere the AI can open a web link.
+- **Zip upload, Claude only.** Takes about two minutes and keeps the skill installed for every chat. Tested on claude.ai on 2026-12-12.
+
+## Option A: paste one prompt (Claude, ChatGPT, Grok, Cursor)
+
+Every skill is one plain text file called SKILL.md. Your AI can read it from the link and follow it. Copy this, swap in the skill you want from the table below, and paste it into a new chat:
+
+```text
+Read this skill file and follow it step by step whenever I ask for this kind of work:
+https://raw.githubusercontent.com/LeedlyAi/leedly-skills-public/main/plugins/PLUGIN/skills/SKILL/SKILL.md
+Confirm you've read it by telling me in two lines what it does and what you need from me.
+```
+
+| Skill | PLUGIN | SKILL |
+|---|---|---|
+| Founder Voice Interview | start-here | voice-interview-page |
+| SEO landing page writer | start-here | seo-landing-page-writer |
+| Long recording to shorts | start-here | longform-to-shorts |
+| Public relations | marketing | public-relations |
+| Launch | marketing | launch |
+| Google review replies | marketing | review-reply-drafter |
+| Google Business Profile offer | marketing | gbp-offer-campaign |
+| First principles | decisions | first-principles |
+| Red team | decisions | red-team |
+| Number trace | decisions | number-trace |
+| Acquisition due diligence | decisions | acquisition-due-diligence |
+
+**Keep it for every chat.** A pasted prompt lasts for that chat. To keep a skill, put the same prompt in your AI's saved instructions: a Project in ChatGPT, Claude or Grok, or a Cursor rule. If your AI says it can't open links, open the link yourself, copy the whole file, and paste it in its place.
+
+## Option B: zip upload (Claude desktop and claude.ai)
+
+### 1. Download the zip
 
 Get it from [leedly.com/skills](https://leedly.com/skills/). Don't unzip it.
 
@@ -13,8 +44,12 @@ Get it from [leedly.com/skills](https://leedly.com/skills/). Don't unzip it.
 - launch.zip
 - review-reply-drafter.zip
 - gbp-offer-campaign.zip
+- first-principles.zip
+- red-team.zip
+- number-trace.zip
+- acquisition-due-diligence.zip
 
-## 2. Upload it
+### 2. Upload it
 
 1. In Claude, click **Plugins** in the left sidebar.
 2. Click **Add**, then **Upload plugin**.
@@ -23,7 +58,7 @@ Get it from [leedly.com/skills](https://leedly.com/skills/). Don't unzip it.
 
 You'll see "added and ready to use". On a Team or Enterprise plan, an admin may need to allow uploads for the organization first.
 
-## 3. Use it
+### 3. Use it
 
 Start a new chat and ask for the job in plain words. Claude loads the skill when your request matches it. Try:
 
@@ -34,6 +69,10 @@ Start a new chat and ask for the job in plain words. Claude loads the skill when
 - "Are we ready to launch next month?" (launch)
 - "Draft replies to our last five Google reviews." (review-reply-drafter)
 - "Set up a holiday offer on our Google Business Profile." (gbp-offer-campaign)
+- "Take this pricing decision back to first principles." (first-principles)
+- "Red team this plan before I send it." (red-team)
+- "Check every number in this proposal." (number-trace)
+- "I'm buying a business. Build my due diligence list." (acquisition-due-diligence)
 
 Not sure it loaded? Ask "Use the voice-interview-page skill" by name.
 

@@ -1,0 +1,18 @@
+{
+  "name": "leedly-decisions",
+  "version": "1.0.0",
+  "description": "Four skills for big calls: first principles before you decide, a red team after you pick a plan, a number check before anything with figures goes out, and due diligence before you buy a business. No terminal, no API keys.",
+  "author": {
+    "name": "Leedly",
+    "url": "https://leedly.com"
+  },
+  "homepage": "https://leedly.com/skills/",
+  "repository": "https://github.com/LeedlyAi/leedly-skills-public",
+  "license": "MIT",
+  "keywords": [
+    "decisions",
+    "strategy",
+    "due-diligence",
+    "acquisitions"
+  ]
+}

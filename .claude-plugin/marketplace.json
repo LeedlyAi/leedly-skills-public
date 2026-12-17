@@ -22,6 +22,11 @@
       "name": "leedly-marketing",
       "source": "./plugins/marketing",
       "description": "Marketing skills: Leedly editions of public-relations and launch (adapted from Corey Haines's marketingskills, MIT), plus Google review replies and Google Business Profile offer campaigns."
+    },
+    {
+      "name": "leedly-decisions",
+      "source": "./plugins/decisions",
+      "description": "Four skills for big calls: first principles before you decide, a red team after you pick a plan, a number check before anything with figures goes out, and due diligence before you buy a business. No terminal, no API keys."
     }
   ]
 }

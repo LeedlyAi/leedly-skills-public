@@ -8,7 +8,10 @@ Every skill here is free and works on its own. You never need Leedly to use them
 
 ## Start here (no terminal, no API keys)
 
-Built for owners. Works in the Claude desktop app and on claude.ai. Download the zip, upload it, done. Step by step: [INSTALL.md](INSTALL.md).
+Built for owners. Two ways in, both in [INSTALL.md](INSTALL.md):
+
+- **Any AI, no zip.** Paste one prompt with the skill's link into Claude, ChatGPT, Grok or Cursor.
+- **Claude, zip upload.** Download the zip, upload it, done.
 
 | Skill | What you get | Tag |
 |---|---|---|
@@ -26,7 +29,18 @@ Built for owners. Works in the Claude desktop app and on claude.ai. Download the
 | [review-reply-drafter](plugins/marketing/skills/review-reply-drafter/) | Owner-voiced replies to Google reviews inside 48 hours, for you to post | Built by Leedly (original SOP by Ari Villa) |
 | [gbp-offer-campaign](plugins/marketing/skills/gbp-offer-campaign/) | A native Google Business Profile Offer post with terms, dates, fine print and a landing page | Built by Leedly (original SOP by Ari Villa) |
 
-All four come as zips. For the two adapted skills, [NOTICE](NOTICE) lists exactly what we changed.
+All four come as zips or work with the paste prompt. For the two adapted skills, [NOTICE](NOTICE) lists exactly what we changed.
+
+## Decisions
+
+For the big calls. No terminal, no API keys. Zip or paste prompt.
+
+| Skill | What you get | Tag |
+|---|---|---|
+| [first-principles](plugins/decisions/skills/first-principles/) | Every assumption behind a decision marked true, false or unknown, the answer rebuilt from what's true, and the cheapest test for the rest | Built by Leedly (original process by Clayton Turner) |
+| [red-team](plugins/decisions/skills/red-team/) | Six hostile roles attack your plan, then one verdict: go, go with changes, rethink or kill | Built by Leedly (original process by Clayton Turner) |
+| [number-trace](plugins/decisions/skills/number-trace/) | Every number in a proposal, report or deck traced to a source, fixed or removed before it goes out | Built by Leedly (original process by Clayton Turner) |
+| [acquisition-due-diligence](plugins/decisions/skills/acquisition-due-diligence/) | Document request list, seller questions ranked deal killers first, red-flag review and an earnout and non-compete checklist | Built by Leedly (original process by Clayton Turner) |
 
 ## For your team (needs a terminal or API keys)
 
@@ -50,7 +64,7 @@ All four come as zips. For the two adapted skills, [NOTICE](NOTICE) lists exactl
 /plugin install leedly-start-here@leedly-skills
 ```
 
-The other plugins are `leedly-marketing` and `leedly-operator`.
+The other plugins are `leedly-marketing`, `leedly-decisions` and `leedly-operator`.
 
 ## Third-party skills we use and recommend
 
