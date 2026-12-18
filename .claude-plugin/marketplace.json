@@ -26,7 +26,7 @@
     {
       "name": "leedly-decisions",
       "source": "./plugins/decisions",
-      "description": "Four skills for big calls: first principles before you decide, a red team after you pick a plan, a number check before anything with figures goes out, and due diligence before you buy a business. No terminal, no API keys."
+      "description": "Five skills for big calls and daily follow-through: first principles before you decide, a red team after you pick a plan, a number check before anything with figures goes out, due diligence before you buy a business, and a daily sweep that ends every workday with zero unaddressed items. No terminal, no API keys."
     }
   ]
 }

@@ -41,6 +41,7 @@ For the big calls. No terminal, no API keys. Zip or paste prompt.
 | [red-team](plugins/decisions/skills/red-team/) | Six hostile roles attack your plan, then one verdict: go, go with changes, rethink or kill | Built by Leedly (original process by Clayton Turner) |
 | [number-trace](plugins/decisions/skills/number-trace/) | Every number in a proposal, report or deck traced to a source, fixed or removed before it goes out | Built by Leedly (original process by Clayton Turner) |
 | [acquisition-due-diligence](plugins/decisions/skills/acquisition-due-diligence/) | Document request list, seller questions ranked deal killers first, red-flag review and an earnout and non-compete checklist | Built by Leedly (original process by Clayton Turner) |
+| [daily-sweep](plugins/decisions/skills/daily-sweep/) | A start-of-day and end-of-day sweep: every open task and request gets one decision card, and the day ends with zero unaddressed items. Pairs with [decision-box](https://github.com/LeedlyAi/decision-box) | Built by Leedly (original SOP by Ari Villa) |
 
 ## For your team (needs a terminal or API keys)
 

@@ -22,6 +22,7 @@ ZIP_SKILLS = [
     "plugins/decisions/skills/red-team",
     "plugins/decisions/skills/number-trace",
     "plugins/decisions/skills/acquisition-due-diligence",
+    "plugins/decisions/skills/daily-sweep",
 ]
 EXTRA = {  # license files carried into adapted skills' zips
     "plugins/marketing/skills/public-relations": ["NOTICE", "plugins/marketing/LICENSE-marketingskills"],

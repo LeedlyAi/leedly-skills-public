@@ -28,6 +28,7 @@ Confirm you've read it by telling me in two lines what it does and what you need
 | Red team | decisions | red-team |
 | Number trace | decisions | number-trace |
 | Acquisition due diligence | decisions | acquisition-due-diligence |
+| Daily sweep | decisions | daily-sweep |
 
 **Keep it for every chat.** A pasted prompt lasts for that chat. To keep a skill, put the same prompt in your AI's saved instructions: a Project in ChatGPT, Claude or Grok, or a Cursor rule. If your AI says it can't open links, open the link yourself, copy the whole file, and paste it in its place.
 
@@ -48,6 +49,7 @@ Get it from [leedly.com/skills](https://leedly.com/skills/). Don't unzip it.
 - red-team.zip
 - number-trace.zip
 - acquisition-due-diligence.zip
+- daily-sweep.zip
 
 ### 2. Upload it
 
@@ -73,6 +75,7 @@ Start a new chat and ask for the job in plain words. Claude loads the skill when
 - "Red team this plan before I send it." (red-team)
 - "Check every number in this proposal." (number-trace)
 - "I'm buying a business. Build my due diligence list." (acquisition-due-diligence)
+- "Run my end-of-day sweep." (daily-sweep)
 
 Not sure it loaded? Ask "Use the voice-interview-page skill" by name.
 
