@@ -14,6 +14,7 @@ ZIP_SKILLS = [
     "plugins/start-here/skills/voice-interview-page",
     "plugins/start-here/skills/seo-landing-page-writer",
     "plugins/start-here/skills/longform-to-shorts",
+    "plugins/start-here/skills/team-source-of-truth",
     "plugins/marketing/skills/public-relations",
     "plugins/marketing/skills/launch",
     "plugins/marketing/skills/review-reply-drafter",

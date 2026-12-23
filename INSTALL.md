@@ -20,6 +20,7 @@ Confirm you've read it by telling me in two lines what it does and what you need
 | Founder Voice Interview | start-here | voice-interview-page |
 | SEO landing page writer | start-here | seo-landing-page-writer |
 | Long recording to shorts | start-here | longform-to-shorts |
+| Team source of truth | start-here | team-source-of-truth |
 | Public relations | marketing | public-relations |
 | Launch | marketing | launch |
 | Google review replies | marketing | review-reply-drafter |
