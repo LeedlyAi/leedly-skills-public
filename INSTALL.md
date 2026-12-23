@@ -21,6 +21,7 @@ Confirm you've read it by telling me in two lines what it does and what you need
 | SEO landing page writer | start-here | seo-landing-page-writer |
 | Long recording to shorts | start-here | longform-to-shorts |
 | Team source of truth | start-here | team-source-of-truth |
+| Agent bus | start-here | agent-bus |
 | Public relations | marketing | public-relations |
 | Launch | marketing | launch |
 | Google review replies | marketing | review-reply-drafter |
