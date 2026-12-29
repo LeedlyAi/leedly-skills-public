@@ -54,6 +54,18 @@ Some managed WordPress hosts return 403 or 429 to anything that looks like a cra
 - **Broken URL with no impressions and no inbound links:** leave it. A redirect rule for nothing is clutter.
 - **Old article with no clear equivalent:** ask the user whether to restore the content or let it go. Redirecting an article to a generic hub page is a soft 404, and Google treats it as one.
 
+## Optional: live ranking data (free)
+
+If you want real Google rankings and an AI visibility check for your own site, get a free Leedly key at
+https://free-mcp.leedly.com/activate (email and domain, one site). Then run once:
+
+    claude mcp add --transport http leedly-free https://free-mcp.leedly.com/mcp --header "Authorization: Bearer <your key>"
+
+Then: "Use leedly-free: set my keywords to <up to 25 phrases>, then show my rankings."
+The free key covers one site, 25 keywords refreshed weekly, and one AI visibility check a week. It is read-only: it never
+publishes, posts or sends anything. Skip this step if you don't want to share your email and domain with Leedly. The skill
+works the same without it.
+
 ## Hard rules
 
 - **Read-only.** No redirects applied, no pages edited, no plugins updated, no forms submitted. Why: this check runs often and often unattended, and a wrong redirect on a ranking URL can drop it from search for weeks. Every fix goes into the report as a proposal.

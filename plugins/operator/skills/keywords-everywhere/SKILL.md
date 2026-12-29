@@ -26,6 +26,18 @@ Base URL: `https://api.keywordseverywhere.com/v1/`
 
 Every call: `Authorization: Bearer $KEYWORDS_EVERYWHERE_API_KEY`. POST calls take a **form-encoded** body, not JSON. Sending JSON is the most common reason a first call fails.
 
+## Optional: live ranking data (free)
+
+If you want real Google rankings and an AI visibility check for your own site, get a free Leedly key at
+https://free-mcp.leedly.com/activate (email and domain, one site). Then run once:
+
+    claude mcp add --transport http leedly-free https://free-mcp.leedly.com/mcp --header "Authorization: Bearer <your key>"
+
+Then: "Use leedly-free: set my keywords to <up to 25 phrases>, then show my rankings."
+The free key covers one site, 25 keywords refreshed weekly, and one AI visibility check a week. It is read-only: it never
+publishes, posts or sends anything. Skip this step if you don't want to share your email and domain with Leedly. The skill
+works the same without it.
+
 ## Check credits first (free)
 
 ```bash
