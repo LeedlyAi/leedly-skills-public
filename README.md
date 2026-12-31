@@ -30,8 +30,9 @@ Built for owners. Two ways in, both in [INSTALL.md](INSTALL.md):
 
 | [review-reply-drafter](plugins/marketing/skills/review-reply-drafter/) | Owner-voiced replies to Google reviews inside 48 hours, for you to post | Built by Leedly (original SOP by Ari Villa) |
 | [gbp-offer-campaign](plugins/marketing/skills/gbp-offer-campaign/) | A native Google Business Profile Offer post with terms, dates, fine print and a landing page | Built by Leedly (original SOP by Ari Villa) |
+| [networking-follow-up](plugins/marketing/skills/networking-follow-up/) | Business card photos in, a checked contact list, personal same-night drafts and a 14-day schedule out. Drafts only | Built by Leedly (original process by Clayton Turner) |
 
-All four come as zips or work with the paste prompt. For the two adapted skills, [NOTICE](NOTICE) lists exactly what we changed.
+All five come as zips or work with the paste prompt. For the two adapted skills, [NOTICE](NOTICE) lists exactly what we changed.
 
 ## Decisions
 
