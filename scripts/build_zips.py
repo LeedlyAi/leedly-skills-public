@@ -21,6 +21,7 @@ ZIP_SKILLS = [
     "plugins/marketing/skills/review-reply-drafter",
     "plugins/marketing/skills/gbp-offer-campaign",
     "plugins/marketing/skills/networking-follow-up",
+    "plugins/marketing/skills/directory-listings",
     "plugins/decisions/skills/first-principles",
     "plugins/decisions/skills/red-team",
     "plugins/decisions/skills/number-trace",

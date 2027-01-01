@@ -27,6 +27,7 @@ Confirm you've read it by telling me in two lines what it does and what you need
 | Google review replies | marketing | review-reply-drafter |
 | Google Business Profile offer | marketing | gbp-offer-campaign |
 | Networking follow-up | marketing | networking-follow-up |
+| Directory listings | marketing | directory-listings |
 | First principles | decisions | first-principles |
 | Red team | decisions | red-team |
 | Number trace | decisions | number-trace |
@@ -49,6 +50,7 @@ Get it from [leedly.com/skills](https://leedly.com/skills/). Don't unzip it.
 - review-reply-drafter.zip
 - gbp-offer-campaign.zip
 - networking-follow-up.zip
+- directory-listings.zip
 - first-principles.zip
 - red-team.zip
 - number-trace.zip
@@ -76,6 +78,7 @@ Start a new chat and ask for the job in plain words. Claude loads the skill when
 - "Draft replies to our last five Google reviews." (review-reply-drafter)
 - "Set up a holiday offer on our Google Business Profile." (gbp-offer-campaign)
 - "I met these people tonight. Here are their cards." (networking-follow-up)
+- "Get us listed on the directories ChatGPT cites for our city." (directory-listings)
 - "Take this pricing decision back to first principles." (first-principles)
 - "Red team this plan before I send it." (red-team)
 - "Check every number in this proposal." (number-trace)

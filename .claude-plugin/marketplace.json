@@ -21,7 +21,7 @@
     {
       "name": "leedly-marketing",
       "source": "./plugins/marketing",
-      "description": "Marketing skills: Leedly editions of public-relations and launch (adapted from Corey Haines's marketingskills, MIT), plus Google review replies, Google Business Profile offer campaigns and networking follow-up."
+      "description": "Marketing skills: Leedly editions of public-relations and launch (adapted from Corey Haines's marketingskills, MIT), plus Google review replies, Google Business Profile offer campaigns, networking follow-up and directory listings."
     },
     {
       "name": "leedly-decisions",

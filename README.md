@@ -17,6 +17,7 @@ Built for owners. Two ways in, both in [INSTALL.md](INSTALL.md):
 |---|---|---|
 | [Founder Voice Interview](plugins/start-here/skills/voice-interview-page/) (`voice-interview-page`) | Claude interviews you by voice memo or text, then writes your About or service page in your own words | Built by Leedly |
 | [seo-landing-page-writer](plugins/start-here/skills/seo-landing-page-writer/) | A publish-ready landing page from your notes: title, meta, sections, FAQ, schema | Built by Leedly (original process by Clayton Turner) |
+| [directory-listings](plugins/marketing/skills/directory-listings/) | One locked set of business facts, the directories AI cites for your city, full profile text for each, and a tracked list of what is live. Free profiles first; nothing paid without your yes | Built by Leedly |
 | [longform-to-shorts](plugins/start-here/skills/longform-to-shorts/) | 3 to 5 short clips from one podcast, webinar or interview, with hooks, captions and post copy | Built by Leedly |
 | [team-source-of-truth](plugins/start-here/skills/team-source-of-truth/) | Set up Notion, a private repo and Supabase so your team and partners share one AI brain, ready for an agent bus | Built by Leedly |
 | [agent-bus](plugins/start-here/skills/agent-bus/) | One job table your agents pass work through, with a person's approval before anything goes out | Built by Leedly |
